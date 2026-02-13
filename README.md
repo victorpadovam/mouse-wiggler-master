@@ -1,3 +1,10 @@
+cd /Users/victorpadovam/Downloads/mouse-wiggler-master
+source venv/bin/activate
+python3 proof-of-concept-v1.py
+
+
+sudo /sbin/shutdown -h 12:00
+
 # Python Mouse Wiggler
 Python script created using PyAutoGUI to simulate "random" mouse and keyboard movements...basically to stop screensavers, your PC going to sleep or to always look active at work :-D
 
